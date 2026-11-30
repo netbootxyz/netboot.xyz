@@ -1581,13 +1581,13 @@ endpoints:
     os: omarchy
     version: 4.0.6
   proxmox-ve-arm64:
-    path: /asset-mirror/releases/download/9.2-1-ab708b5c/
+    path: /asset-mirror/releases/download/9.3-1-ab708b5c/
     files:
     - initrd
     - proxmox.iso
     - vmlinuz
     os: proxmox-ve
-    version: 9.2-1
+    version: 9.3-1
     arch: arm64
   debian-12-live-kernel:
     path: /debian-core-12/releases/download/13.8.0-5c1c2d54/
