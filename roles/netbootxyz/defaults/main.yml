@@ -247,11 +247,11 @@ releases:
     mirror: https://builds.coreos.fedoraproject.org
     name: Fedora CoreOS
     versions:
-    - code_name: 45.20261030.3.1
+    - code_name: 45.20261118.3.1
       name: stable
-    - code_name: 45.20261118.2.1
+    - code_name: 45.20261201.2.1
       name: testing
-    - code_name: 45.20261118.1.1
+    - code_name: 45.20261201.1.1
       name: next
   debian:
     archive_mirror: http://archive.debian.org
