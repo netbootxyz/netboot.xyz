@@ -1,0 +1,3 @@
+fail-on: none
+ignore-images:
+  - ghcr.io/netbootxyz/builder*
