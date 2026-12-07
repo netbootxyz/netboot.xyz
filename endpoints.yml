@@ -519,13 +519,13 @@ endpoints:
     version: 20261124T170101Z
     arch: x86
   gentoo-arm64:
-    path: /asset-mirror/releases/download/20261108T230104Z-e9d13c28/
+    path: /asset-mirror/releases/download/20261115T234600Z-e9d13c28/
     files:
     - image.squashfs
     - initrd
     - vmlinuz
     os: gentoo
-    version: 20261108T230104Z
+    version: 20261115T234600Z
     arch: arm64
   gentoo-amd64:
     path: /asset-mirror/releases/download/20261025T170057Z-245180de/
