@@ -22,17 +22,17 @@ chain --autofree https://boot.netboot.xyz/menu.ipxe ||
 goto nbxyz
 
 :nbxyz-prod
-chain https://boot.netboot.xyz/version.ipxe ||
+chain --autofree https://boot.netboot.xyz/version.ipxe ||
 chain --autofree https://boot.netboot.xyz/${upstream_version}/menu.ipxe ||
 goto nbxyz
 
 :nbxyz-staging
-chain https://staging.boot.netboot.xyz/version.ipxe ||
+chain --autofree https://staging.boot.netboot.xyz/version.ipxe ||
 chain --autofree https://staging.boot.netboot.xyz/${upstream_version}/menu.ipxe ||
 goto nbxyz
 
 :nbxyz-dev
-chain https://s3.amazonaws.com/dev.boot.netboot.xyz/version.ipxe ||
+chain --autofree https://s3.amazonaws.com/dev.boot.netboot.xyz/version.ipxe ||
 chain --autofree https://s3.amazonaws.com/dev.boot.netboot.xyz/${upstream_version}/menu.ipxe ||
 goto nbxyz
 

@@ -29,6 +29,7 @@ goto flatcar_exit
 :beta
 :alpha
 :edge
+imgfree
 set release ${menu}
 set base-url https://flatcar.cdn.cncf.io/${release}/${os_arch}-usr/current
 kernel ${base-url}/flatcar_production_pxe.vmlinuz ${flatcar_firstboot} ${flatcar_params} flatcar.autologin=tty1 flatcar.autologin=ttyS0 initrd=flatcar_production_pxe_image.cpio.gz ${cmdline}
