@@ -537,14 +537,14 @@ endpoints:
     version: 20261115T170104Z
     arch: amd64
   tails:
-    path: /asset-mirror/releases/download/7.19-9a1a16cf/
+    path: /asset-mirror/releases/download/7.19.1-9a1a16cf/
     files:
     - vmlinuz
     - initrd.img
     - 9990-misc-helpers.sh
     - tails-amd64.iso
     os: tails
-    version: '7.19'
+    version: 7.19.1
     arch: amd64
   hrmpf:
     path: /asset-mirror/releases/download/20231124-1008bb6d/
