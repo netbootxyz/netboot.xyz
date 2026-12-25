@@ -30,7 +30,7 @@ goto boot
 
 :boot
 imgfree
-kernel ${url}vmlinuz ip=dhcp root=live:/image.img {{ kernel_params }}
+kernel ${url}vmlinuz ip=dhcp root=live:/image.img cdroot {{ kernel_params }}
 initrd ${url}initrd
 initrd ${url}image.squashfs /image.img
 boot
