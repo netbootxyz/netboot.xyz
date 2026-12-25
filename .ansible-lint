@@ -7,3 +7,4 @@ skip_list:
   - risky-shell-pipe  # Shells that use pipes should set the pipefail option.
   - literal-compare  # Don't compare to literal True/False.
   - var-naming[no-role-prefix]  # Internal variables don't need role prefix.
+  - yaml[indentation]  # defaults/main.yml is machine-written with unindented lists.
