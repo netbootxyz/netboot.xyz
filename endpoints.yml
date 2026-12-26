@@ -1286,13 +1286,13 @@ endpoints:
     kernel: ubuntu-netboot-24.10-arm64
     arch: arm64
   grml-small-amd64:
-    path: /debian-squash/releases/download/2026.09-4e24e4c3/
+    path: /debian-squash/releases/download/2026.12-065c7c0e/
     files:
     - filesystem.squashfs
     - initrd
     - vmlinuz
     os: grml
-    version: '2026.09'
+    version: '2026.12'
     flavor: small
     arch: amd64
   grml-full-amd64:
