@@ -1306,13 +1306,13 @@ endpoints:
     flavor: full
     arch: amd64
   grml-full-arm64:
-    path: /debian-squash/releases/download/2026.09-ce330cfb/
+    path: /debian-squash/releases/download/2026.12-25abf756/
     files:
     - filesystem.squashfs
     - initrd
     - vmlinuz
     os: grml
-    version: '2026.09'
+    version: '2026.12'
     flavor: full
     arch: arm64
   grml-small-arm64:
