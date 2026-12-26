@@ -130,7 +130,7 @@ goto boot-proxmox
 
 :boot-proxmox
 imgfree
-kernel ${kernel_url}vmlinuz ${vga_params} ramdisk_size=16777216 rw quiet ${params} {{ kernel_params }}
+kernel ${kernel_url}vmlinuz ${vga_params} ramdisk_size=16777216 initramfs_options=size=90% rw quiet ${params} {{ kernel_params }}
 initrd ${kernel_url}initrd
 initrd ${kernel_url}proxmox.iso /proxmox.iso
 boot
